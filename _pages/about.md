@@ -3,6 +3,8 @@ layout: about
 title: about
 permalink: /
 subtitle: Computer engineer working on machine learning and game development
+nav: true
+nav_order: 1
 
 profile:
   align: right
@@ -20,7 +22,7 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
@@ -29,14 +31,9 @@ I'm a Computer Engineering graduate from TED University, Ankara. I work on machi
 
 My recent work studies privacy-preserving retrieval-augmented generation (RAG) for Turkish consumer law: I built a system that runs fully on local hardware and compared seven open and closed models on how faithfully they answer from legal sources. The paper was presented at IEEE IDAP'26.
 
-Outside research, I'm building Asylum, a psychological horror game in Unity, where the player hears and fights their own inner voices.
+Outside research, I'm building *Asylum*, a psychological horror game in Unity, where the player hears and fights their own inner voices.
 
-Research interests
-
-LLM evaluation and reliability
-Retrieval-augmented generation
-AI-driven game systems
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+**Research interests**
+- LLM evaluation and reliability
+- Retrieval-augmented generation
+- AI-driven game systems

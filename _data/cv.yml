@@ -1,18 +1,16 @@
 cv:
-  name: Albert Einstein
+  name: Ahmet Kınaç
   label: Scientist
-  email: einstein@example.com
+  email: kinacahmett@gmail.com
   location: Princeton, NJ
   image: ""
   summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: KinacAhmett
     - network: LinkedIn
-      username: example
+      username: ahmetkinac
 
   address:
     street: 2712 Broadway St
