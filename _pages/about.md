@@ -31,7 +31,7 @@ I'm a Computer Engineering graduate from TED University, Ankara. I work on machi
 
 My recent work studies privacy-preserving retrieval-augmented generation (RAG) for Turkish consumer law: I built a system that runs fully on local hardware and compared seven open and closed models on how faithfully they answer from legal sources. The paper was presented at IEEE IDAP'26.
 
-Outside research, I'm building *Asylum*, a psychological horror game in Unity, where the player hears and fights their own inner voices.
+Outside research, I'm building *Asylum*, a psychological horror game in Unity.
 
 **Research interests**
 - LLM evaluation and reliability
