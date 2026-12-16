@@ -3,10 +3,12 @@ layout: about
 title: about
 permalink: /
 subtitle: Computer engineer working on machine learning and game development
-nav: false
+nav: true
+nav_order: 1
 
 profile:
   align: right
+  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     Ankara, Türkiye
