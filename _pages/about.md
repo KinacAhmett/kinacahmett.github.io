@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: Computer engineer working on machine learning and game development
-nav: true
+nav: false
 nav_order: 1
 
 profile:
