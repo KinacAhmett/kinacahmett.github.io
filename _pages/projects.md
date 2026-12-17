@@ -2,10 +2,9 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research and side projects I've built.
 nav: true
 nav_order: 3
-display_categories: [research]
 horizontal: false
 ---
 
