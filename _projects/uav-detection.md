@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Drone Detection
-description: Finding small, fast drones in RGB and thermal video.
+description: Finding small, fast drones in RGB and thermal video, with 0.99 mAP on videos the model never saw.
 importance: 2
 category: research
 ---

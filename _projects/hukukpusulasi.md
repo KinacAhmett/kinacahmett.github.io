@@ -1,6 +1,6 @@
 ---
 layout: page
-title: HukukPusulası
+title: Hukuk Pusulası
 description: Ask a consumer-law question in Turkish and get an answer with its legal source, without your data leaving your computer.
 importance: 1
 category: research
